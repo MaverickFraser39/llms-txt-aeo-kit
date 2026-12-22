@@ -1,0 +1,60 @@
+# robots.txt template for B2B sites that want to be reachable by AI search
+# engines and AI assistants (Answer Engine Optimization / AI search visibility).
+#
+# 1. Copy this file to https://yourdomain.com/robots.txt
+# 2. Replace https://example.com with your own domain.
+# 3. Remove or disallow any paths that should stay private.
+#
+# robots.txt states preferences; it does not enforce them. Each operator
+# documents which of its agents follow robots.txt, so check the operator's
+# own crawler documentation before relying on a rule.
+
+# Everyone may crawl public pages.
+User-agent: *
+Allow: /
+
+# --- OpenAI ---
+# GPTBot collects content that may be used to train OpenAI models.
+User-agent: GPTBot
+Allow: /
+
+# OAI-SearchBot indexes pages for ChatGPT search results.
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT-User fetches a page when a ChatGPT user asks about it.
+User-agent: ChatGPT-User
+Allow: /
+
+# --- Anthropic ---
+# ClaudeBot collects content that may be used to train Anthropic models.
+User-agent: ClaudeBot
+Allow: /
+
+# --- Perplexity ---
+# PerplexityBot indexes pages for Perplexity search results.
+User-agent: PerplexityBot
+Allow: /
+
+# --- Google ---
+# Google-Extended is a control token, not a separate crawler. It governs
+# whether crawled content may be used for Gemini training and grounding.
+User-agent: Google-Extended
+Allow: /
+
+# --- Apple ---
+# Applebot-Extended is a control token for Apple's generative AI training.
+User-agent: Applebot-Extended
+Allow: /
+
+# To opt out of AI model training while staying visible in AI search, change
+# "Allow: /" to "Disallow: /" for the training crawlers and control tokens
+# only (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended), and keep
+# OAI-SearchBot, ChatGPT-User and PerplexityBot allowed.
+
+# Keep private areas closed to every crawler.
+User-agent: *
+Disallow: /app/
+Disallow: /admin/
+
+Sitemap: https://example.com/sitemap.xml

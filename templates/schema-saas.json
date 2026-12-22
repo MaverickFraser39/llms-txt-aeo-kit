@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Company Name",
+      "url": "https://example.com/",
+      "logo": "https://example.com/logo.png",
+      "description": "One sentence describing what the company does and who it serves.",
+      "sameAs": [
+        "https://www.linkedin.com/company/example",
+        "https://x.com/example",
+        "https://github.com/example"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Company Name",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://example.com/#software",
+      "name": "Product Name",
+      "url": "https://example.com/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "One or two sentences describing what the software does.",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/faq#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Product Name do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Answer in one to three factual sentences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is Product Name for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Describe the teams or companies that use it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get started with Product Name?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Describe the sign-up, demo, or install step."
+          }
+        }
+      ]
+    }
+  ]
+}

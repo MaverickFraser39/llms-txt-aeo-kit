@@ -1,0 +1,40 @@
+# [Company Name]
+
+> [One or two sentences that say exactly what the product is, who it is for, and the main problem it solves. Write it the way you would want an AI assistant to describe you.]
+
+[Optional: 1-3 short paragraphs of key facts an assistant should know before answering questions about you: what the product does, who uses it, how it is deployed, and anything people often get wrong. Keep claims factual and current.]
+
+## Product
+
+- [Product overview](https://example.com/): What the product does, in one line.
+- [Features](https://example.com/features): Main capabilities.
+- [Pricing](https://example.com/pricing): Plans and what each includes.
+- [Integrations](https://example.com/integrations): Tools the product connects to.
+- [Security](https://example.com/security): Security and compliance information.
+
+## Use cases
+
+- [Use case 1](https://example.com/use-cases/one): Who it is for and what outcome they get.
+- [Use case 2](https://example.com/use-cases/two): Who it is for and what outcome they get.
+
+## Comparisons
+
+- [Company vs. Competitor](https://example.com/compare/competitor): A factual comparison.
+
+## Docs
+
+- [Documentation](https://docs.example.com/): Setup guides and API reference.
+- [API reference](https://docs.example.com/api): Endpoints, authentication, and examples.
+- [Changelog](https://example.com/changelog): Recent product changes.
+
+## Company
+
+- [About](https://example.com/about): Company background and team.
+- [Customers](https://example.com/customers): Case studies.
+- [Blog](https://example.com/blog): Articles and guides.
+- [Contact](https://example.com/contact): How to reach sales or support.
+
+## Optional
+
+- [Privacy policy](https://example.com/privacy): How personal data is handled.
+- [Terms of service](https://example.com/terms): Terms for using the product.
